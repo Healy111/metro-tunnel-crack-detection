@@ -1,0 +1,8 @@
+data/
+runs/
+manual_screenshots/
+models/pretrained_base/
+*.docx
+__pycache__/
+*.pyc
+.DS_Store
